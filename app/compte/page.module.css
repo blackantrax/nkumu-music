@@ -1,0 +1,10 @@
+.main{max-width:56rem;margin:0 auto;padding:clamp(1.25rem,5vw,4rem);min-height:75vh}
+.eyebrow{color:var(--gold);font-size:.8rem;letter-spacing:.12em;margin-top:2rem}
+.main h1{margin:.2rem 0 .6rem}
+.notice{border:1px solid var(--gold-border);border-radius:.75rem;padding:.9rem;margin:1.2rem 0;background:var(--gold-muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1rem;margin-top:2rem}
+.card{min-width:0;display:grid;align-content:start;gap:.8rem;padding:1.2rem;background:var(--surface);border:1px solid var(--gold-border);border-radius:var(--r-md)}
+.card h2,.card p{margin:0}
+.card label{display:grid;gap:.35rem}
+.card input{box-sizing:border-box;display:block;width:100%;min-height:46px;padding:.55rem .65rem;color:var(--text-1);background:var(--surface-2);border:1px solid var(--gold-border);border-radius:.55rem;font:inherit}
+.card input:focus-visible,.card button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}

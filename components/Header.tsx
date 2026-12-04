@@ -61,7 +61,7 @@ export default function Header() {
             ))}
           </div>
 
-          <a href="/dashboard" style={{
+          <a href="/compte" style={{
             display: 'flex', alignItems: 'center', gap: '.375rem',
             padding: '.4rem .9rem', fontSize: '.78rem', fontWeight: 600,
             borderRadius: 20, border: '1px solid rgba(76,175,130,.3)',
@@ -72,7 +72,7 @@ export default function Header() {
             onMouseLeave={e => { e.currentTarget.style.background = 'rgba(76,175,130,.08)' }}
           >
             <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#4caf82', display: 'inline-block', animation: 'pulse 2s infinite' }} />
-            Dashboard Artiste
+            {t('nav.cta_login')}
           </a>
 
           <a href="#waitlist" className="btn btn-gold" style={{ padding: '.5rem 1.25rem', fontSize: '.82rem', display: 'flex', alignItems: 'center', gap: '.375rem' }}>
